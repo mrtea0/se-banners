@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "Carica immagine di riferimento (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Rimuovi",
   "hull.reference_opacity": "Opacità:",
-  "hull.btn_redo": "Rifare",,
+  "hull.btn_redo": "Rifare",
   "hull.btn_resize": "Applica",
   "hull.btn_load_template": "Carica modello",
   "hull.btn_load_template_tip": "Carica scafo da modello esistente per modificarlo",

@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "Carregar imagem de referência (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Remover",
   "hull.reference_opacity": "Opacidade:",
-  "hull.btn_redo": "Refazer",,
+  "hull.btn_redo": "Refazer",
   "hull.btn_resize": "Aplicar",
   "hull.btn_load_template": "Carregar modelo",
   "hull.btn_load_template_tip": "Carregar casco de modelo existente para edição",

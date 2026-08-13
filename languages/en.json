@@ -1272,7 +1272,7 @@
   "hull.btn_load_ref_tip": "Load reference image (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Clear",
   "hull.reference_opacity": "Opacity:",
-  "hull.btn_redo": "Redo",,
+  "hull.btn_redo": "Redo",
   "hull.faction_player": "Player",
   "hull.tools": "Tools",
   "hull.tool_fill_tip": "Flood fill with floor (LMB) or erase (RMB)",

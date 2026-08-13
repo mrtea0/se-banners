@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "Cargar imagen de referencia (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Quitar",
   "hull.reference_opacity": "Opacidad:",
-  "hull.btn_redo": "Rehacer",,
+  "hull.btn_redo": "Rehacer",
   "hull.btn_resize": "Aplicar",
   "hull.btn_load_template": "Cargar plantilla",
   "hull.btn_load_template_tip": "Cargar casco desde plantilla existente para editar",

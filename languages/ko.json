@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "참조 이미지 불러오기 (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "지우기",
   "hull.reference_opacity": "불투명도:",
-  "hull.btn_redo": "다시 실행",,
+  "hull.btn_redo": "다시 실행",
   "hull.btn_resize": "적용",
   "hull.btn_load_template": "템플릿 불러오기",
   "hull.btn_load_template_tip": "기존 템플릿에서 선체를 불러와 편집",

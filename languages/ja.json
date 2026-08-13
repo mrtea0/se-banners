@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "参照画像を読み込む (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "削除",
   "hull.reference_opacity": "不透明度:",
-  "hull.btn_redo": "やり直し",,
+  "hull.btn_redo": "やり直し",
   "hull.btn_resize": "適用",
   "hull.btn_load_template": "テンプレート読込",
   "hull.btn_load_template_tip": "既存テンプレートから船体を読み込んで編集",

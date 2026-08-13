@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "Charger une image de référence (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Effacer",
   "hull.reference_opacity": "Opacité :",
-  "hull.btn_redo": "Rétablir",,
+  "hull.btn_redo": "Rétablir",
   "hull.btn_resize": "Appliquer",
   "hull.btn_load_template": "Charger modèle",
   "hull.btn_load_template_tip": "Charger la coque depuis un modèle existant pour modification",

@@ -1249,7 +1249,7 @@
   "hull.btn_load_ref_tip": "Wczytaj obraz referencyjny (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Usuń",
   "hull.reference_opacity": "Krycie:",
-  "hull.btn_redo": "Ponów",,
+  "hull.btn_redo": "Ponów",
   "hull.btn_resize": "Zastosuj",
   "hull.btn_load_template": "Wczytaj szablon",
   "hull.btn_load_template_tip": "Wczytaj kadłub z istniejącego szablonu do edycji",

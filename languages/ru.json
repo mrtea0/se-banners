@@ -1259,7 +1259,7 @@
   "hull.btn_load_ref_tip": "Загрузить референс-изображение (PNG, JPG, BMP)",
   "hull.btn_clear_ref": "Убрать",
   "hull.reference_opacity": "Прозрачность:",
-  "hull.btn_redo": "Повтор",,
+  "hull.btn_redo": "Повтор",
   "hull.hotkeys_text": "F — пол\nG — заливка\nDel — ластик\n1/2/3 — кисть\nH — по центру\nCtrl+Z — отмена\nCtrl+Y — повтор\nShift+ЛКМ — линия\nПКМ — стереть\nКолесо — зум\nПробел+ЛКМ — пан",
   "hull.grid_size": "Размер корабля",
   "hull.export_conflict_title": "Конфликт имени",
