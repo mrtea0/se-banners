@@ -41,42 +41,6 @@
   ],
   "compactBanners": 
   [     
-    {
-      "name": "compact_ask_features",
-      "bannerImageUrl": "",
-      "clickUrl": "https://www.t.me/mrtea07",
-      "durationSeconds": 10,
-      "tooltip": "Написать в Telegram",
-      "stretch": "Uniform",
-      "clickAction": "url",
-      "text": "Что хотели бы увидеть в новой версии?",
-      "subText": "Нажми и напиши в Telegram @mrtea07",
-      "forceShow": false
-    },
-    {
-      "name": "compact_сbrigplusru",
-      "bannerImageUrl": "https://raw.githubusercontent.com/mrtea0/se-banners/main/banners/compact_сbrigplusru.png",
-      "clickUrl": "https://brigplus.ru/catalog/katalog_po_vidam/pol_%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B9",
-      "durationSeconds": 10,
-      "tooltip":"Магазин косметики, парфюмерии, бытовой химии и товаров для ухода",
-      "stretch": "Uniform",
-      "clickAction": "url",
-      "text": "",
-      "subText": "",
-      "forceShow": false
-    },
-    {
-      "name": "compact_gif_сbrigplusru",
-      "bannerImageUrl": "https://raw.githubusercontent.com/mrtea0/se-banners/main/banners/compact_gif_сbrigplusru.gif",
-      "clickUrl": "https://brigplus.ru/catalog/katalog_po_vidam/pol_%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B9",
-      "durationSeconds": 60,
-      "tooltip":"Магазин косметики, парфюмерии, бытовой химии и товаров для ухода",
-      "stretch": "Uniform",
-      "clickAction": "url",
-      "text": "",
-      "subText": "",
-      "forceShow": false
-    }
   ],
   "miniBanners": 
   [
@@ -133,5 +97,6 @@
   "delete_banner_cache_all": false,
   "request_current_online": false,
   "self_delete_version": "RU.9, RU.9.0, RU.9.1, RU.9.2, RU.10, RU.11, 9, 9.0, 9.1, 9.2, 10, 11, 11.1",
+  "update_url": "https://raw.githubusercontent.com/mrtea0/se-banners/main/releases/Space Haven Save Editor.exe",
   "languages": ["ru:Русский:3","en:English:3","zh:中文:3","cs:Čeština:3","de:Deutsch:3","es:Español:3","fr:Français:3","it:Italiano:3","ja:日本語:3","ko:한국어:3","pl:Polski:3","pt:Português (Brasil):3","tr:Türkçe:3","saveyan:Русский (Сейвианский):3"]
 }
